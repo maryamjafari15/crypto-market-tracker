@@ -36,7 +36,7 @@ This project uses the public CoinPaprika API to retrieve cryptocurrency and exch
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/maryamjafari15/js-project.git
+   git clone https://github.com/maryamjafari15/crypto-market-tracker.git
    ```
 
 2. Open the project folder in your code editor.
